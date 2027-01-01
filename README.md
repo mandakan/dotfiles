@@ -16,6 +16,7 @@ machine, never here. See [Per-host settings](#per-host-settings).
 ├── bin/
 │   └── capture-claude-settings   # fold live settings edits into the host overlay
 └── home/                     # chezmoi source state, rendered into $HOME
+    ├── dot_zshenv            # PATH for commands run over ssh (mosh, et)
     ├── dot_zshrc             # zsh + Oh My Zsh + powerlevel10k config
     ├── dot_p10k.zsh          # powerlevel10k prompt tuning
     ├── dot_nanorc.tmpl       # nano config, platform-specific syntax include

@@ -25,6 +25,7 @@ brew "fzf"
 brew "gh"
 brew "git"
 brew "mas"
+brew "mosh"  # server side is found through ~/.zshenv
 brew "nano"
 brew "p7zip"
 brew "pre-commit"
