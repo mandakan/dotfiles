@@ -1,0 +1,7 @@
+# Read by every zsh, also the one sshd starts to run a single command.
+# mosh and et start their server side that way (`ssh host mosh-server new`).
+# That shell reads neither .zprofile nor .zshrc, so Homebrew has to be on PATH
+# here or the server is not found. Appended, so the order .zshrc sets is kept.
+if [[ -d /opt/homebrew/bin && ":$PATH:" != *":/opt/homebrew/bin:"* ]]; then
+  export PATH="$PATH:/opt/homebrew/bin"
+fi
